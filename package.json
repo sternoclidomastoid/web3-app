@@ -1,28 +1,25 @@
 {
-  "name": "with-tailwind",
-  "devDependencies": {
-    "prettier": "^3.5.3",
-    "prettier-plugin-tailwindcss": "^0.6.11",
-    "turbo": "^2.5.3"
-  },
-  "engines": {
-    "node": "22"
-  },
-  "packageManager": "bun@1.2.3",
-  "private": true,
-  "scripts": {
-    "build": "turbo run build",
-    "build:web": "turbo run build --filter=web",
-    "dev": "turbo run dev",
-    "lint": "turbo run lint",
-    "check-types": "turbo run check-types",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
-  },
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
-  "dependencies": {
-    "viem": "2.31.0"
-  }
+	"name": "with-tailwind",
+	"devDependencies": {
+		"prettier": "^3.5.3",
+		"prettier-plugin-tailwindcss": "^0.6.11",
+		"turbo": "^2.5.3"
+	},
+	"engines": {
+		"node": "22"
+	},
+	"packageManager": "bun@1.2.3",
+	"private": true,
+	"scripts": {
+		"build": "turbo run build",
+		"build:web": "turbo run build --filter=web",
+		"dev": "turbo run dev",
+		"lint": "turbo run lint",
+		"check-types": "turbo run check-types",
+		"format": "prettier --write \"**/*.{ts,tsx,md}\""
+	},
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	]
 }

@@ -1,5 +1,5 @@
 {
-	"name": "@repo/library",
+	"name": "@repo/web3-library",
 	"version": "0.0.0",
 	"exports": {
 		".": "./src/index.ts"
@@ -16,9 +16,7 @@
 		"@repo/typescript-config": "*",
 		"eslint": "^9.26.0",
 		"tsup": "^8.5.0",
-		"typescript": "5.8.2"
-	},
-	"dependencies": {
-		"viem": "^2.37.6"
+		"typescript": "5.8.2",
+		"viem": "^2.37.3"
 	}
 }

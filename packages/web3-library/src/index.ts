@@ -1,3 +1,3 @@
-export const dummyFunction = () => {
-  console.log("Dummy function called");
-};
+import { dummyFunction } from "@repo/library";
+
+export const dummyFunction2 = () => dummyFunction();
