@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "web3-app",
+  "account_id": "e775b5c710d04aad475bea60926a89fb",
+  "compatibility_date": "2026-11-15",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./apps/web3-app/out",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}

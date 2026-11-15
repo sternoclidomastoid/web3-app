@@ -1,25 +1,32 @@
 {
-	"name": "with-tailwind",
-	"devDependencies": {
-		"prettier": "^3.5.3",
-		"prettier-plugin-tailwindcss": "^0.6.11",
-		"turbo": "^2.5.3"
-	},
-	"engines": {
-		"node": "22"
-	},
-	"packageManager": "bun@1.2.3",
-	"private": true,
-	"scripts": {
-		"build": "turbo run build",
-		"build:web": "turbo run build --filter=web",
-		"dev": "turbo run dev",
-		"lint": "turbo run lint",
-		"check-types": "turbo run check-types",
-		"format": "prettier --write \"**/*.{ts,tsx,md}\""
-	},
-	"workspaces": [
-		"apps/*",
-		"packages/*"
-	]
+  "name": "web3-app-starter",
+  "devDependencies": {
+    "prettier": "^3.5.3",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "turbo": "^2.5.3",
+    "wrangler": "4.160.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "bun@1.3.6",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "build:web": "turbo run build --filter=web3-app",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "deploy": "bun run build:web && wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "overrides": {
+    "wagmi": "2.17.0",
+    "viem": "2.37.6"
+  }
 }

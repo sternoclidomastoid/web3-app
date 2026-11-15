@@ -1,4 +1,3 @@
-import { Providers } from "@/components/providers";
 import { ThemeToggle } from "@repo/ui/theme-toggle";
 import { Button } from "@repo/ui/components/ui/button";
 import { ExternalLinkButton } from "@repo/ui/external-link-button";
@@ -6,7 +5,7 @@ import { ConnectButton } from "@rainbow-me/rainbowkit";
 
 export default function Home() {
   return (
-    <Providers>
+    <>
       <main>
         <div className="min-h-screen flex flex-col w-full max-w-7xl mx-auto p-8">
           <Header />
@@ -14,14 +13,14 @@ export default function Home() {
           <Footer />
         </div>
       </main>
-    </Providers>
+    </>
   );
 }
 
 const Header = () => {
   return (
     <div className="w-full p-4 flex flex-row justify-end sm:justify-between">
-      <DeployOnVercelButton className="hidden sm:block" />
+      <UseTemplateButton className="hidden sm:block" />
       <ConnectButton />
     </div>
   );
@@ -45,7 +44,7 @@ const Content = () => {
           components folder.
         </p>
       </div>
-      <DeployOnVercelButton className="sm:hidden block mx-auto mb-4" />
+      <UseTemplateButton className="sm:hidden block mx-auto mb-4" />
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-center">
         <ExternalLinkButton href="https://wagmi.sh" icon>
           Wagmi
@@ -62,22 +61,22 @@ const Content = () => {
         <ExternalLinkButton href="https://tanstack.com/query/latest" icon>
           TanStack Query
         </ExternalLinkButton>
-        <ExternalLinkButton href="https://vercel.com/" icon>
-          Vercel
+        <ExternalLinkButton href="https://developers.cloudflare.com/workers/" icon>
+          Cloudflare
         </ExternalLinkButton>
       </div>
     </div>
   );
 };
 
-const DeployOnVercelButton = ({ className }: { className?: string }) => (
+const UseTemplateButton = ({ className }: { className?: string }) => (
   <a
     className={className}
     target="_blank"
     rel="noreferrer"
-    href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdylandesrosier%2Fweb3-app&env=NEXT_PUBLIC_INFURA_ID"
+    href="https://github.com/sternoclidomastoid/web3-app/generate"
   >
-    <Button className="font-extrabold text-base">Deploy on Vercel</Button>
+    <Button className="font-extrabold text-base">Use this template</Button>
   </a>
 );
 
@@ -89,7 +88,7 @@ const Footer = () => {
       </ExternalLinkButton>
       <ExternalLinkButton
         variant={"ghost"}
-        href="https://github.com/dylandesrosier"
+        href="https://github.com/sternoclidomastoid/web3-app"
       >
         Github
       </ExternalLinkButton>
