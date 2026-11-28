@@ -25,12 +25,12 @@ jobs:
         with:
           bun-version: '1.4.5'
       - run: bun install --frozen-lockfile
-      - run: bun run typecheck
-      - run: bun run lint
       - name: Build Web3 starter
         run: bun run build:web
         env:
           NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID: ${{ vars.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID }}
+      - run: bun run typecheck
+      - run: bun run lint
       - name: Deploy to Cloudflare
         if: github.event_name != 'pull_request'
         run: bunx wrangler deploy

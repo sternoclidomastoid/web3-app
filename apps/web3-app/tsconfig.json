@@ -1,6 +1,7 @@
 {
   "extends": "@repo/typescript-config/nextjs.json",
   "compilerOptions": {
+    "noUncheckedSideEffectImports": false,
     "plugins": [
       {
         "name": "next"
