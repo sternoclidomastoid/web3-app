@@ -16,7 +16,7 @@
 		"@repo/typescript-config": "*",
 		"eslint": "^9.26.0",
 		"tsup": "^8.5.0",
-		"typescript": "5.8.2",
+		"typescript": "^7.0.2",
 		"viem": "^2.37.3"
 	}
 }
